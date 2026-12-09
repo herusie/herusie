@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="jofel@herusie: neofetch output in a Windows XP window. OS: JofelOS 2000. Languages: JavaScript, PHP, Python, HTML. Location: Antipolo City, Philippines.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f63c9"/>
+      <stop offset="1" stop-color="#8fb5ee"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f8cf3"/>
+      <stop offset="0.5" stop-color="#0f5cd6"/>
+      <stop offset="1" stop-color="#0a3a9c"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdfdfe"/>
+      <stop offset="1" stop-color="#dde2ea"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f4ea"/>
+      <stop offset="1" stop-color="#e6e2d4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="400" fill="url(#sky)"/>
+  <rect width="900" height="400" fill="none" stroke="#1d4ea8" stroke-width="2"/>
+
+  <!-- window frame -->
+  <rect x="20" y="18" width="860" height="364" rx="8" fill="url(#body)" stroke="#0831d9" stroke-width="1.5"/>
+
+  <!-- title bar -->
+  <path d="M20 26 a8 8 0 0 1 8 -8 h844 a8 8 0 0 1 8 8 v26 H20 Z" fill="url(#title)" stroke="#0a3a9c"/>
+  <path d="M22 20 h856" stroke="#8fc0ff" stroke-opacity=".7" stroke-width="1"/>
+  <text x="36" y="41" font-family="Tahoma, Verdana, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">JofelOS — neofetch</text>
+
+  <!-- window buttons -->
+  <g font-family="Tahoma, Verdana, sans-serif" font-weight="bold" font-size="12" text-anchor="middle">
+    <rect x="766" y="25" width="26" height="17" rx="3" fill="url(#silver)" stroke="#6b7ea8"/>
+    <rect x="802" y="25" width="26" height="17" rx="3" fill="url(#silver)" stroke="#6b7ea8"/>
+    <rect x="838" y="25" width="26" height="17" rx="3" fill="#e28a96" stroke="#9a3f4a"/>
+    <path d="M772 34 h14" stroke="#1c3f7a" stroke-width="1.6"/>
+    <rect x="808" y="29" width="14" height="9" fill="none" stroke="#1c3f7a" stroke-width="1.4"/>
+    <path d="M845 30 l10 8 M855 30 l-10 8" stroke="#5c1a22" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+
+  <!-- menu bar -->
+  <rect x="22" y="52" width="856" height="22" fill="url(#silver)"/>
+  <g font-family="Tahoma, Verdana, sans-serif" font-size="12" fill="#1a2a44">
+    <text x="36" y="67">File</text>
+    <text x="74" y="67">Edit</text>
+    <text x="112" y="67">View</text>
+    <text x="156" y="67">Favorites</text>
+    <text x="224" y="67">Tools</text>
+    <text x="268" y="67">Help</text>
+  </g>
+  <path d="M22 74 h856" stroke="#aca899"/>
+
+  <!-- white document area -->
+  <rect x="32" y="80" width="836" height="266" fill="#ffffff" stroke="#7f9db9"/>
+
+  <!-- windows flag -->
+  <g transform="translate(52 124)">
+    <path d="M0 8 L40 2 L40 34 L0 40 Z" fill="#e04a3f" stroke="#b73b31"/>
+    <path d="M46 2 L86 8 L86 40 L46 34 Z" fill="#5aa832" stroke="#468a26"/>
+    <path d="M0 46 L40 40 L40 72 L0 78 Z" fill="#2f6fd0" stroke="#2559a8"/>
+    <path d="M46 40 L86 46 L86 78 L46 72 Z" fill="#f2b31c" stroke="#c8940f"/>
+  </g>
+  <text x="52" y="228" font-family="Tahoma, Verdana, sans-serif" font-size="17" font-weight="bold" fill="#0a246a">JofelOS</text>
+  <text x="52" y="248" font-family="Tahoma, Verdana, sans-serif" font-size="12" fill="#3a4a66">Version 5.1 · Build 2600</text>
+  <text x="52" y="266" font-family="Tahoma, Verdana, sans-serif" font-size="12" fill="#3a4a66">Full-stack developer</text>
+
+  <!-- neofetch lines -->
+  <g font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace" font-size="13">
+    <text x="200" y="106" font-weight="bold" fill="#0a246a">jofel@herusie</text>
+    <text x="200" y="122" fill="#8a97b0">----------------------------------------</text>
+
+    <text x="200" y="146" font-weight="bold" fill="#0f5cd6">OS</text>
+    <text x="390" y="146" fill="#22344f">JofelOS 2000 SP3</text>
+
+    <text x="200" y="164" font-weight="bold" fill="#0f5cd6">Host</text>
+    <text x="390" y="164" fill="#22344f">Antipolo City, Rizal, PH</text>
+
+    <text x="200" y="182" font-weight="bold" fill="#0f5cd6">Kernel</text>
+    <text x="390" y="182" fill="#22344f">BS Information Technology</text>
+
+    <text x="200" y="200" font-weight="bold" fill="#0f5cd6">Uptime</text>
+    <text x="390" y="200" fill="#22344f">graduating 2027</text>
+
+    <text x="200" y="218" font-weight="bold" fill="#0f5cd6">Shell</text>
+    <text x="390" y="218" fill="#22344f">zsh (PHP on Tuesdays)</text>
+
+    <text x="200" y="236" font-weight="bold" fill="#0f5cd6">Languages</text>
+    <text x="390" y="236" fill="#22344f">JavaScript, PHP, Python, HTML</text>
+
+    <text x="200" y="254" font-weight="bold" fill="#0f5cd6">Frameworks</text>
+    <text x="390" y="254" fill="#22344f">React, Node, Express, Laravel</text>
+
+    <text x="200" y="272" font-weight="bold" fill="#0f5cd6">Data</text>
+    <text x="390" y="272" fill="#22344f">MySQL, PostgreSQL, Supabase</text>
+
+    <text x="200" y="290" font-weight="bold" fill="#0f5cd6">Cloud</text>
+    <text x="390" y="290" fill="#22344f">AWS EC2, GitHub Pages, Docker</text>
+
+    <text x="200" y="308" font-weight="bold" fill="#0f5cd6">Certifications</text>
+    <text x="390" y="308" fill="#22344f">JavaScript Essentials 1</text>
+
+    <text x="310" y="326" fill="#22344f">Wadhwani Job Ready Skills</text>
+  </g>
+
+  <!-- status bar -->
+  <rect x="32" y="350" width="836" height="24" fill="url(#silver)" stroke="#aca899"/>
+  <path d="M32 362 h836" stroke="#ffffff" stroke-opacity=".8"/>
+  <rect x="40" y="354" width="150" height="16" fill="#ece9d8" stroke="#aca899"/>
+  <text x="46" y="366" font-family="Tahoma, Verdana, sans-serif" font-size="11" fill="#22344f">4 objects</text>
+  <rect x="720" y="354" width="140" height="16" fill="#ece9d8" stroke="#aca899"/>
+  <text x="726" y="366" font-family="Tahoma, Verdana, sans-serif" font-size="11" fill="#22344f">My Computer</text>
+
+</svg>
