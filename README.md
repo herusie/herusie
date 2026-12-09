@@ -13,27 +13,5 @@
 
 <br>
 
----
-
-### My Computer
-
-```
-╔══════════════════════════════════════════════════════════════════╗
-║  C:\Projects\                                       _   □   ✕   ║
-╠══════════════════════════════════════════════════════════════════╣
-║   [-] library-management-system   PHP · MySQL · AWS EC2          ║
-║   [-] security-app                Python · Flask · Docker        ║
-║   [-] tricycle-franchising        React · Node · PostgreSQL      ║
-║   [-] desktop-portfolio           HTML · CSS · JavaScript        ║
-╚══════════════════════════════════════════════════════════════════╝
-```
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [library-management-system](https://github.com/herusie/library-management-system) | Cataloguing, borrowing, overdue tracking, reports. On AWS EC2. | PHP, MySQL, Apache |
-| [security-app](https://github.com/herusie/security-app) | Message integrity exercise: hardened build against tampered build. | Python, Flask, Docker |
-| Tricycle Franchising System | Capstone. Paper records for 8,000+ drivers, replaced. Source private. | React, Node, PostgreSQL, MFA |
-
-<br>
 
 <sub>Best viewed in 1024×768 · no pop-ups · no build step</sub>
