@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="jofel@herusie: OS: hersuie 2000. Languages: JavaScript, PHP, Python, HTML. Location: Antipolo City, Philippines.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="jofel@herusie: OS: JofelOS 2000. Languages: JavaScript, PHP, Python, HTML. Location: Antipolo City, Philippines.">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#2f63c9"/>
@@ -28,7 +28,7 @@
   <!-- title bar -->
   <path d="M20 26 a8 8 0 0 1 8 -8 h844 a8 8 0 0 1 8 8 v26 H20 Z" fill="url(#title)" stroke="#0a3a9c"/>
   <path d="M22 20 h856" stroke="#8fc0ff" stroke-opacity=".7" stroke-width="1"/>
-  <text x="36" y="41" font-family="Tahoma, Verdana, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">herusie <3</text>
+  <text x="36" y="41" font-family="Tahoma, Verdana, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">herusie &lt;3</text>
 
   <!-- window buttons -->
   <g font-family="Tahoma, Verdana, sans-serif" font-weight="bold" font-size="12" text-anchor="middle">
@@ -97,7 +97,6 @@
 
     <text x="200" y="290" font-weight="bold" fill="#0f5cd6">Cloud</text>
     <text x="390" y="290" fill="#22344f">AWS EC2, GitHub Pages, Docker</text>
-    
   </g>
 
   <!-- status bar -->
@@ -107,5 +106,4 @@
   <text x="46" y="366" font-family="Tahoma, Verdana, sans-serif" font-size="11" fill="#22344f">4 objects</text>
   <rect x="720" y="354" width="140" height="16" fill="#ece9d8" stroke="#aca899"/>
   <text x="726" y="366" font-family="Tahoma, Verdana, sans-serif" font-size="11" fill="#22344f">My Computer</text>
-
 </svg>
