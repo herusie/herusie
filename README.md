@@ -12,6 +12,3 @@
 </p>
 
 <br>
-
-
-<sub>Best viewed in 1024×768 · no pop-ups · no build step</sub>
